@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FontCraft OS</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_my_fonts">My Fonts</string>
+    <string name="nav_apply">Apply</string>
+</resources>

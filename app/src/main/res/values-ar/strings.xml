@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">فونت كرافت OS</string>
+    <string name="nav_explore">استكشاف</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_my_fonts">خطوطي</string>
+    <string name="nav_apply">التطبيق</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="packages" path="packages/" />
+    <files-path name="fonts" path="fonts/" />
+    <files-path name="backups" path="backups/" />
+    <cache-path name="shared_cache" path="shared/" />
+</paths>
